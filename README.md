@@ -721,6 +721,10 @@ Reasoning, as an essential ability for complex problem-solving, can provide back
 24. **Can Pruning Improve Reasoning? Revisiting Long-CoT Compression with Capability in Mind for Better Reasoning**
 
     *Shangziqi Zhao, Jiahao Yuan, Guisong Yang, Usman Naseem.* [[abs](https://arxiv.org/abs/2505.14582)], 2025.05
+
+25. **Adversarial Math Word Problem Generation.**
+
+    *Roy Xie, Chengxuan Huang, Junlin Wang, Bhuwan Dhingra.* [[abs](https://aclanthology.org/2024.findings-emnlp.292/)], [[code](https://github.com/ruoyuxie/adversarial_mwps_generation)], 2024.11
 ---
 
 ## 🧰 Resources
